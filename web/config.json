@@ -1,0 +1,13 @@
+{
+    "server_name": "MONARCH RP",
+    "team": [
+        { "label": "IlMelons", "role": "Owner", "profile": "ilmelons.webp" },
+        { "label": "Rico", "role": "Owner", "profile": "rico.webp" }
+    ],
+    "socials": [
+        { "icon": "fa-brands fa-discord", "link": "https://discord.gg/WKtk65yBC6", "label": "Discord" },
+        { "icon": "fa-brands fa-github", "link": "https://github.com/Monarch-Devs", "label": "GitHub" },
+        { "icon": "fa-solid fa-globe", "link": "https://monarch-devs.com", "label": "Site" },
+        { "icon": "fa-brands fa-ko-fi", "link": "https://ko-fi.com/ilmelons", "label": "Kofi" }
+    ]
+}

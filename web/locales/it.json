@@ -1,0 +1,14 @@
+{
+    "team_title": "IL NOSTRO TEAM",
+    "welcome": "Benvenuto {0}!",
+    "init_log": "Inizializzazione...",
+    "log_running_init": "Esecuzione delle funzioni di inizializzazione {0}",
+    "log_starting_init_order": "Avvio inizializzazione {0} ({1} elementi)...",
+    "log_invoking_init": "Esecuzione di {0} ({1}) ({2}/{3})...",
+    "log_init_complete": "Inizializzazione di {0} ({1}) completata.",
+    "log_done_init": "Funzioni di inizializzazione {0} completate!",
+    "log_starting_data_files": "Caricamento di {0} file...",
+    "log_loaded_file": "Caricato {0}.",
+    "log_files_loaded": "File caricati correttamente.",
+    "log_loading_map": "Caricamento funzione mappa #{0}."
+}

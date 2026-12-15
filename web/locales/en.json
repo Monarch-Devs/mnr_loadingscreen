@@ -1,0 +1,14 @@
+{
+    "team_title": "OUR TEAM",
+    "welcome": "Welcome {0}!",
+    "init_log": "Initializing...",
+    "log_running_init": "Running {0} initialization functions",
+    "log_starting_init_order": "Starting {0} initialization ({1} items)...",
+    "log_invoking_init": "Invoking {0} {1} initialization ({2}/{3})...",
+    "log_init_complete": "Initialization of {0} {1} complete.",
+    "log_done_init": "Done running {0} init functions!",
+    "log_starting_data_files": "Starting loading of {0} data files...",
+    "log_loaded_file": "Loaded {0}.",
+    "log_files_loaded": "Files loaded successfully.",
+    "log_loading_map": "Loading map function #{0}."
+}
