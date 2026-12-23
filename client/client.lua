@@ -11,7 +11,7 @@ RegisterNUICallback('mnr_loadingscreen:nui:Shutdown', function(_, cb)
     ShutdownLoadingScreen()
     ShutdownLoadingScreenNui()
 
-    TriggerEvent('mnr:client:PlayerReady', true)
+    TriggerEvent('mnr:client:FinishedLoading', true)
 end)
 
 SendLoadingScreenMessage('{"eventName":"clientReady"}')
